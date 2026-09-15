@@ -28,7 +28,7 @@ Umami is the only website analytics tool. Every full content page loads `https:/
 
 ## Policy drafts
 
-The owner is **Candoo Labs / Wolke, Zaehlerweg 5, 6300 Zug, Switzerland**, as supplied by the user. The support/privacy email is **support@knistertap.com**. The name and postal address appear only in the legal notice; Support, Privacy and Terms link there. The website domain is **https://knistertap.com**, with GitHub Pages selected for hosting. Hosting data-handling details, Umami instance details, retention periods, intended age groups and commercial features still need to be completed. The documents mark those gaps instead of inventing them.
+The owner is **Candoo Labs / Wolke, Zaehlerweg 5, 6300 Zug, Switzerland**, as supplied by the user. The support/privacy email is **support@knistertap.com**. The public legal notice contains contact details only; the operator section and postal address were removed at the owner’s request. Support, Privacy and Terms link to those contact details. The website domain is **https://knistertap.com**, with GitHub Pages selected for hosting. Hosting data-handling details, Umami instance details, retention periods, intended age groups and commercial features still need to be completed. The documents mark those gaps instead of inventing them.
 
 The Terms of Service supplement website/service use. They are not a replacement custom Apple EULA. The Privacy Policy has a Wörtli-specific section grounded in the inspected source, including automatic Game Center submissions when authenticated.
 

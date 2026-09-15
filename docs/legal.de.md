@@ -2,17 +2,10 @@
 
 > Updated / Stand: 2026-09-09
 
-Knistertap wird von Candoo Labs / Wolke betrieben. Hier findest du die Angaben zum Betreiber und die Kontaktmöglichkeiten.
+Hier findest du die Kontaktmöglichkeiten für Knistertap.
 
-## 1. Betreiber
-
-Candoo Labs / Wolke
-Zaehlerweg 5
-6300 Zug
-Schweiz
-
-## 2. Kontakt
+## 1. Kontakt
 
 E-Mail für Fragen zur Website, Spielesupport und Datenschutz: support@knistertap.com
 Website: https://knistertap.com
-Stand: 9. September 2026.
+Stand: 15. September 2026.

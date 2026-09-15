@@ -6,7 +6,7 @@ This notice explains how Knistertap handles personal information when you visit 
 
 ## 1. Who is responsible?
 
-The operator’s identity and postal address are listed in the legal notice: /en/legal/. This operator is responsible for the processing described in this notice.
+Contact details for questions about the processing described in this notice are listed in the legal notice: /en/legal/.
 Contact for privacy questions and requests: support@knistertap.com.
 Effective date: 9 September 2026. Website: https://knistertap.com.
 

@@ -6,7 +6,7 @@ Diese Erklärung beschreibt den Umgang mit Personendaten beim Besuch dieser Webs
 
 ## 1. Wer ist verantwortlich?
 
-Identität und Postanschrift des Betreibers findest du im Impressum: /de/legal/. Dieser Betreiber ist für die hier beschriebene Datenbearbeitung verantwortlich.
+Kontaktangaben für Fragen zur hier beschriebenen Datenbearbeitung findest du im Impressum: /de/legal/.
 Kontakt für Datenschutzfragen und Anfragen: support@knistertap.com.
 Gültig ab: 9. September 2026. Website: https://knistertap.com.
 

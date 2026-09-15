@@ -6,7 +6,7 @@ Dieser Entwurf beschreibt die vorgesehenen Regeln für Knistertaps Website und z
 
 ## 1. Über Knistertap und diese Bedingungen
 
-Identität und Postanschrift des Betreibers findest du im Impressum: /de/legal/. Kontakt: support@knistertap.com. Gültig ab: 9. September 2026.
+Kontaktangaben findest du im Impressum: /de/legal/. Kontakt: support@knistertap.com. Gültig ab: 9. September 2026.
 Diese Bedingungen betreffen die Website und vom Betreiber angebotene Dienste, die ausdrücklich darauf verweisen. Sie ersetzen weder die Softwarelizenz einer App noch Apples Dienstbedingungen oder zwingende Rechte. Wo eine vertragliche Zustimmung nötig ist, müssen die relevanten Bedingungen in einem geeigneten Zustimmungsverfahren vorgelegt werden.
 
 ## 2. Wozu die Spiele gedacht sind
