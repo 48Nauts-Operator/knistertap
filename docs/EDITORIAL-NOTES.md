@@ -9,7 +9,7 @@ Drafted 9 September 2026. The requested drafts are in `privacy.en.md`, `privacy.
 - The maker confirmed there are no sales, orders or payments on the website; it showcases games and provides support.
 - Support/privacy contact: support@knistertap.com (supplied by the maker).
 - Website analytics: Umami only; script connected, instance operator and hosting details pending.
-- Operator: Candoo Labs / Wolke.
+- Operator: Candoo Labs.
 - Public address: Zaehlerweg 5, 6300 Zug, Switzerland.
 - Mission: enjoyable daily mental challenges, vocabulary, focus, and independent judgment in the age of AI.
 - Founder interest: building and investigating apps that might support people with cognitive difficulties; effectiveness needs validation.
@@ -78,3 +78,7 @@ Only Umami is authorized for website analytics. The supplied script `https://wav
 The operator notice now contains the supplied operator name, full postal address, email, website and update date in both languages. Empty registration, VAT and representative placeholders were removed from the public notice; no absence of registration or VAT liability has been asserted. If applicable identifiers or a fuller legal identity are supplied, add them to this notice only. Other policy drafts retain their remaining editorial notes; `legal.draft = false` does not set the site-wide `legalReviewed` release flag.
 
 [SECO’s account of Article 3(1)(s) UWG](https://www.seco.admin.ch/de/vor-dem-kauf-und-vertragsabschluss) requires clear identity and contact details including email for e-commerce providers. Its [broader webshop guidance](https://www.kmu.admin.ch/de/informationen-ueber-den-betreiber) also lists a contact person, phone and UID. The current game showcase has no website checkout. This cleanup does not certify the entity’s legal identity or every obligation for future sales and other target markets.
+
+## Public copy cleanup — 15 September 2026
+
+The maker requested Candoo Labs without the former suffix, an expanded Impressum with practical examples, and removal of the grey privacy draft boxes. The public legal notice now uses Candoo Labs and omits the postal address. The public Privacy Policy uses verified service information and no editorial placeholders. Outstanding privacy facts are preserved in [PRIVACY-REVIEW.md](PRIVACY-REVIEW.md); this presentation change does not mark the site legally reviewed. Terms remain a separate draft.

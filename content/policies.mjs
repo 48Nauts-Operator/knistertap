@@ -1,24 +1,51 @@
-// Editorial drafts. Brackets identify information or decisions the operator must supply.
+// Public privacy/legal copy and draft terms. Outstanding privacy questions are in docs/PRIVACY-REVIEW.md.
 export const policies = {
   en: {
     privacy: {
-      title: 'Privacy Policy',
-      intro: 'This notice explains how Knistertap handles personal information when you visit this website, contact the developer, or use a game listed below. Game-specific sections supplement the shared information; they do not imply that every game processes the same data.',
-      sections: [
-        ['Who is responsible?', 'Contact details for questions about the processing described in this notice are listed in the legal notice: /en/legal/.\nContact for privacy questions and requests: support@knistertap.com.\nEffective date: 9 September 2026. Website: https://knistertap.com.'],
-        ['Website visits', 'Your browser sends connection information when it requests a page, including an IP address and information needed to deliver the page.\n[CONFIRM HOST / CDN, COUNTRIES, EXACT LOG FIELDS, PURPOSES, RECIPIENTS, AND LOG RETENTION.]\nKnistertap uses Umami for website analytics through https://wave.21nauts.com. The website loads its tracking script from https://wave.21nauts.com/script.js. Its purpose is to understand website usage and improve the pages. No additional analytics tools or advertising trackers are planned. Fonts and artwork are served locally; the website has no embedded third-party media or newsletter form.\nAccording to Umami’s documentation, its tracking script does not use cookies: https://docs.umami.is/docs/faq. This does not mean that the hosting and analytics infrastructure receives no connection information.\n[THE UMAMI SCRIPT IS CONNECTED. CONFIRM THE INSTANCE OPERATOR AND INFRASTRUCTURE PROVIDERS, SELF-HOSTED OR CLOUD SETUP, PROCESSING COUNTRIES, DATA FIELDS, ACCESS, RETENTION, AND ANY APPLICABLE LEGAL BASIS OR CHOICE MECHANISM.]'],
-        ['Contacting the developer', 'When you email us, we receive your email address, the name you provide, your message, and any attachments. We use that information to respond, investigate the issue you report, and keep the correspondence needed to resolve it. Please do not send passwords, medical records, or information about another person unless it is necessary and you are entitled to share it.\n[EMAIL PROVIDER, PROCESSING COUNTRIES, WHO HAS ACCESS, AND HOW LONG CLOSED SUPPORT REQUESTS ARE KEPT.]'],
-        ['Wörtli: game data and sharing', 'Wörtli stores the current daily puzzle day, submitted guesses, game statistics, streak information, and whether you have seen the help screen on your device. This lets the game resume your daily puzzle and display your results. Practice guesses are not saved by the inspected game code.\nThe current implementation includes Apple Game Center. If you are already authenticated with Game Center, Wörtli can submit your guess count and streak when a daily round ends. Opening the leaderboard is not the only trigger for a submission.\nGame Center is an Apple service. Your Game Center profile and scores can be visible to others according to Apple’s service and your settings. Apple describes its handling at https://www.apple.com/legal/privacy/data/en/game-center/. You can manage Game Center through your Apple device settings.\nUsing the game’s share action sends a result summary to the app or recipient you choose. That destination handles the shared information under its own practices.\n[VERIFY THESE DETAILS AGAINST THE RELEASE BUILD. CONFIRM ANY ADS, ANALYTICS, PURCHASES, CLOUD BACKUPS, DIAGNOSTICS AVAILABLE THROUGH APPLE, AND OTHER SDKS; ADD THEM IF USED.]'],
-        ['Additional games and services', 'Each additional game covered by this notice will have its own named section explaining its data, purposes, services, and controls. A game with materially different practices will receive an appropriate supplement or separate notice before those practices apply.\n[ADD THE CONFIRMED RELEASE CATALOGUE AND ANY OTHER PROCESSING. DO NOT TREAT THIS WÖRTLI SECTION AS A BLANKET “NO DATA COLLECTED” DECLARATION.]'],
-        ['Recipients and international processing', 'Our hosting and email providers process the information described above to deliver those services. Apple and the destinations you choose for sharing handle information as described in the relevant game section. We disclose information where a binding legal obligation requires it.\n[LIST OTHER RECIPIENTS, IF ANY. IDENTIFY ALL RELEVANT PROCESSING COUNTRIES AND ANY REQUIRED TRANSFER SAFEGUARDS. CONFIRM WHETHER THE OPERATOR USES ANY OTHER DISCLOSURES, SALES, OR MARKETING ARRANGEMENTS.]'],
-        ['How long information is kept', 'Local Wörtli progress remains in the app’s device storage until that storage is cleared. Deleting rather than offloading the app normally removes its local data; device backups and Apple-held Game Center records are separate. We cannot promise deletion of data held by Apple or a destination you chose for sharing.\nWebsite logs: [PERIOD]. Closed support correspondence: [PERIOD]. Required business records: [CATEGORIES AND APPLICABLE PERIODS]. Backup deletion cycle: [PERIOD].\nWhere a specific record must be kept longer to meet a legal obligation or resolve an active dispute, access should be limited to that purpose. [CONFIRM THE OPERATOR’S ACTUAL RETENTION PROCEDURE.]'],
-        ['Your requests and choices', 'You can contact support@knistertap.com to ask what information we hold about you or to request a correction or deletion. Other rights, including objection, restriction, or portability, depend on the law that applies. Where processing depends on consent, you can withdraw that consent for future processing. We may need proportionate information to verify your identity before handling a request.\nYou can raise a concern with the competent data protection authority. [CONFIRM THE OPERATOR’S JURISDICTION, THE RELEVANT AUTHORITY, RESPONSE PROCEDURE, AND ANY REQUIRED REPRESENTATIVE.]'],
-        ['Applicable rules and purposes', '[CONFIRM WHICH DATA PROTECTION LAWS APPLY. IF GDPR APPLIES, MAP EACH PROCESSING ACTIVITY TO ITS ACTUAL LEGAL BASIS AND EXPLAIN RELEVANT LEGITIMATE INTERESTS; DO NOT RELY ON A GENERAL CONSENT STATEMENT.]\nReading this notice is not consent to optional tracking or unrelated marketing. Any required choice will be presented separately before the relevant processing begins.'],
-        ['Children and sensitive information', 'App age ratings describe content suitability; they do not by themselves establish permission to process children’s data.\n[CONFIRM INTENDED AGES, COUNTRIES, WHETHER CHILDREN ARE TARGETED, AND THE PARENTAL OR OTHER SAFEGUARDS REQUIRED BY THE ACTUAL FEATURES.]\nKnistertap’s recreational games are not a channel for submitting diagnoses or clinical records. Any future study involving health information would require its own explanation and participation arrangements; it is not covered merely by visiting this website.'],
-        ['Changes to this notice', 'We will update this notice when the described practices change and identify the effective date. Where a material change requires additional notice or a new choice, we will provide it before applying the change. Questions can be sent to support@knistertap.com.'],
-      ],
-    },
-    terms: {
+  "title": "Privacy Policy",
+  "intro": "This notice explains how Knistertap handles personal information when you visit this website, contact the developer, or use a game listed below. Game-specific sections supplement the shared information; they do not imply that every game processes the same data.",
+  "sections": [
+    [
+      "Who is responsible?",
+      "Contact details for questions about the processing described in this notice are listed in the legal notice: /en/legal/.\nContact for privacy questions and requests: support@knistertap.com.\nEffective date: 15 September 2026. Website: https://knistertap.com."
+    ],
+    [
+      "Website visits",
+      "Your browser sends connection information when it requests a page, including an IP address and the information needed to deliver the page.\nThis website is hosted on GitHub Pages. GitHub logs and stores visitors’ IP addresses for security purposes. Information about GitHub’s handling of this data is available at https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.\nKnistertap uses Umami through https://wave.21nauts.com to understand website usage and improve the pages. Umami’s documented analytics include page views, referring websites, browser and operating system, device type and country. Its tracking code does not use cookies. The hosting and analytics infrastructure still receives connection information. Details about the analytics software: https://docs.umami.is/docs/faq.\nFonts, images and gameplay videos are served from this website. The video player does not load an external video platform. There is no newsletter form or additional advertising tracker on this website."
+    ],
+    [
+      "Contacting the developer",
+      "When you email us, we receive your email address, the name you provide, your message, and any attachments. We use that information to respond, investigate the issue you report, and keep the correspondence needed to resolve it. Please do not send passwords, medical records, or information about another person unless it is necessary and you are entitled to share it."
+    ],
+    [
+      "Wörtli: game data and sharing",
+      "Wörtli stores the current daily puzzle day, submitted guesses, game statistics, streak information, and whether you have seen the help screen on your device. This lets the game resume your daily puzzle and display your results. Practice rounds are not saved as games you can resume later.\nWörtli includes Apple Game Center. If you are already authenticated with Game Center, Wörtli can submit your guess count and streak when a daily round ends. Opening the leaderboard is not the only trigger for a submission.\nGame Center is an Apple service. Your Game Center profile and scores can be visible to others according to Apple’s service and your settings. Apple describes its handling at https://www.apple.com/legal/privacy/data/en/game-center/. You can manage Game Center through your Apple device settings.\nUsing the game’s share action sends a result summary to the app or recipient you choose. That destination handles the shared information under its own practices."
+    ],
+    [
+      "Recipients and international processing",
+      "Our hosting and email providers process the information described above to deliver those services. Apple and the destinations you choose for sharing handle information as described in the relevant game section. We disclose information where a binding legal obligation requires it."
+    ],
+    [
+      "Stored data and deletion",
+      "Local Wörtli progress remains in the app’s device storage until that storage is cleared. Deleting rather than offloading the app normally removes its local data; device backups and Apple-held Game Center records are separate. We cannot promise deletion of data held by Apple or a destination you chose for sharing.\nFor questions about stored support correspondence or website analytics, or to request deletion, contact support@knistertap.com. For data managed by GitHub or Apple, see the provider information linked above."
+    ],
+    [
+      "Your requests and choices",
+      "You can contact support@knistertap.com to ask what information we hold about you or to request a correction or deletion. Other rights, including objection, restriction, or portability, depend on the law that applies. Where processing depends on consent, you can withdraw that consent for future processing. We may need proportionate information to verify your identity before handling a request.\nYou can raise a concern with the competent data protection authority. For this Swiss operator, the relevant authority is the Federal Data Protection and Information Commissioner: https://www.edoeb.admin.ch/. Other competent authorities remain available under applicable law."
+    ],
+    [
+      "Children and sensitive information",
+      "App age ratings describe content suitability; they do not by themselves establish permission to process children’s data.\nKnistertap’s recreational games are not a channel for submitting diagnoses or clinical records. Any future study involving health information would require its own explanation and participation arrangements; it is not covered merely by visiting this website."
+    ],
+    [
+      "Changes to this notice",
+      "We will update this notice when the described practices change and identify the effective date. Where a material change requires additional notice or a new choice, we will provide it before applying the change. Questions can be sent to support@knistertap.com."
+    ]
+  ],
+  "draft": false,
+  "updatedDate": "2026-09-15"
+},
+  terms: {
       title: 'Terms of Service',
       intro: 'These draft terms describe the proposed rules for Knistertap’s website and associated game services. Complete the operator details and confirm how the terms will be presented and accepted before using them as binding terms.',
       sections: [
@@ -35,27 +62,85 @@ export const policies = {
         ['Changes, disputes, and contact', 'We will identify the date of revised terms and provide appropriate notice of material changes. Where fresh agreement is required, we will request it rather than relying solely on continued browsing.\n[CONFIRM GOVERNING LAW AND ANY PERMITTED FORUM WITHOUT DISPLACING MANDATORY CONSUMER PROTECTION. THE OPERATOR’S DOMICILE HAS NOT BEEN SUPPLIED.]\nPlease contact support@knistertap.com with a question or concern. This does not prevent you from seeking a remedy through a court, authority, or dispute-resolution body available under applicable law.'],
       ],
     },
-    legal: {title:'Legal notice', draft:false, intro:'Contact details for Knistertap.', sections:[['Contact','Email for website, game support and privacy enquiries: support@knistertap.com\nWebsite: https://knistertap.com\nLast updated: 15 September 2026.']]},
+    legal: {
+  "title": "Legal notice",
+  "draft": false,
+  "updatedDate": "2026-09-15",
+  "intro": "Knistertap is a games project by Candoo Labs. Here you can find who is behind the website, what it covers, and how to get in touch.",
+  "sections": [
+    [
+      "About Candoo Labs",
+      "Candoo Labs is behind Knistertap and the content on this website. Knistertap presents small games for everyday puzzle breaks, including the German word game Wörtli.\nThis website provides game introductions, gameplay images and videos, and support information."
+    ],
+    [
+      "Contact and support",
+      "Email: support@knistertap.com\nWebsite: https://knistertap.com\nYou can contact us about a game, this website, feedback or a collaboration. For example: a word that seems to be missing from Wörtli, a problem opening the game, a broken website link, or a request for images for an article.\nFor a technical issue, include the game name, app version, device, iOS version and the steps that caused it. Please do not send passwords or private account details."
+    ],
+    [
+      "Website content and corrections",
+      "The screenshots, videos and descriptions explain how our games work. Features and device requirements can change as the games are updated. The current App Store listing provides the available version and supported devices.\nIf you notice an error, send us the page address and a short description—for example, an outdated screenshot or an unclear explanation of a game rule."
+    ],
+    [
+      "External services and links",
+      "Some links lead to services outside this website. For example, the download button opens Apple’s App Store. Game Center features within Wörtli use Apple’s service.\nThose providers supply their own information about their services, terms and privacy practices. If a link on our website does not work, you can report it to support@knistertap.com."
+    ],
+    [
+      "Questions about images, videos and text",
+      "Contact Candoo Labs if you would like to use website material or have a question about attribution. For example, tell us which gameplay image you want to use in an article, or which video you would like to include in a presentation. Include the relevant page and how you plan to use it."
+    ],
+    [
+      "Privacy and terms",
+      "Our Privacy Policy describes how information is handled on the website and in the games it covers: https://knistertap.com/en/privacy/\nOur Terms of Service provide further information about using the website and associated services: https://knistertap.com/en/terms/\nPrivacy questions can be sent to support@knistertap.com—for example, a question about website analytics or a request concerning a previous support conversation.\nLast updated: 15 September 2026."
+    ]
+  ]
+},
   },
 };
 policies.de = {
   privacy: {
-    title: 'Datenschutzerklärung',
-    intro: 'Diese Erklärung beschreibt den Umgang mit Personendaten beim Besuch dieser Website, beim Kontakt mit dem Entwickler und bei der Nutzung der unten genannten Spiele. Die Angaben zu einzelnen Spielen ergänzen die gemeinsamen Informationen. Nicht jedes Spiel bearbeitet dieselben Daten.',
-    sections: [
-      ['Wer ist verantwortlich?', 'Kontaktangaben für Fragen zur hier beschriebenen Datenbearbeitung findest du im Impressum: /de/legal/.\nKontakt für Datenschutzfragen und Anfragen: support@knistertap.com.\nGültig ab: 9. September 2026. Website: https://knistertap.com.'],
-      ['Besuch der Website', 'Dein Browser übermittelt beim Abruf einer Seite Verbindungsinformationen, darunter eine IP-Adresse und die für die Auslieferung der Seite benötigten Angaben.\n[HOST / CDN, LÄNDER, KONKRETE PROTOKOLLDATEN, ZWECKE, EMPFÄNGER UND AUFBEWAHRUNGSDAUER BESTÄTIGEN.]\nKnistertap verwendet für die Website-Analyse Umami über https://wave.21nauts.com. Die Website lädt das Tracking-Skript von https://wave.21nauts.com/script.js. Damit möchten wir die Nutzung der Website verstehen und die Seiten verbessern. Weitere Analytics-Tools oder Werbetracker sind nicht vorgesehen. Schriften und Bilder werden lokal ausgeliefert; die Website enthält keine eingebetteten Medien von Drittanbietern und keine Newsletter-Anmeldung.\nLaut Umamis Dokumentation verwendet das Tracking-Skript keine Cookies: https://docs.umami.is/docs/faq. Das bedeutet nicht, dass die Hosting- und Analytics-Infrastruktur keine Verbindungsinformationen erhält.\n[DAS UMAMI-SKRIPT IST EINGEBUNDEN. BETREIBER DER INSTANZ UND INFRASTRUKTURANBIETER, EIGENBETRIEB ODER CLOUD, BEARBEITUNGSLÄNDER, DATENFELDER, ZUGRIFF, AUFBEWAHRUNG UND ALLFÄLLIGE RECHTSGRUNDLAGE ODER AUSWAHLMÖGLICHKEIT BESTÄTIGEN.]'],
-      ['Kontakt mit dem Entwickler', 'Wenn du uns eine E-Mail schreibst, erhalten wir deine E-Mail-Adresse, den angegebenen Namen, deine Nachricht und allfällige Anhänge. Wir verwenden diese Angaben, um zu antworten, das gemeldete Problem zu untersuchen und die für seine Lösung nötige Korrespondenz zu führen. Bitte sende keine Passwörter, medizinischen Unterlagen oder Angaben über andere Personen, ausser dies ist erforderlich und du darfst sie weitergeben.\n[E-MAIL-ANBIETER, BEARBEITUNGSLÄNDER, ZUGRIFFSBERECHTIGTE UND AUFBEWAHRUNGSDAUER ERLEDIGTER SUPPORTANFRAGEN ERGÄNZEN.]'],
-      ['Wörtli: Spieldaten und Teilen', 'Wörtli speichert den Tag des aktuellen Tagesrätsels, eingegebene Versuche, Spielstatistiken, Serien und den Status der Hilfeanzeige auf deinem Gerät. So kannst du das Tagesrätsel fortsetzen und deine Ergebnisse ansehen. Versuche im Übungsmodus werden im geprüften Spielcode nicht gespeichert.\nDie aktuelle Umsetzung enthält Apple Game Center. Wenn du dort bereits angemeldet bist, kann Wörtli nach Abschluss einer Tagesrunde die Anzahl deiner Versuche und deine Serie übermitteln. Das Öffnen der Rangliste ist nicht der einzige Auslöser einer Übermittlung.\nGame Center ist ein Dienst von Apple. Dein Game-Center-Profil und deine Ergebnisse können gemäss Apples Dienst und deinen Einstellungen für andere sichtbar sein. Apples Angaben findest du unter https://www.apple.com/legal/privacy/data/en/game-center/. Game Center lässt sich über die Einstellungen deines Apple-Geräts verwalten.\nMit der Teilen-Funktion übergibst du eine Ergebniszusammenfassung an die von dir gewählte App oder Person. Für die anschliessende Bearbeitung gelten die Regeln dieses Ziels.\n[DIE ANGABEN MIT DER RELEASE-VERSION ABGLEICHEN. WERBUNG, ANALYSE, KÄUFE, CLOUD-BACKUPS, ÜBER APPLE VERFÜGBARE DIAGNOSEDATEN UND WEITERE SDKS BESTÄTIGEN UND GEGEBENENFALLS ERGÄNZEN.]'],
-      ['Weitere Spiele und Dienste', 'Jedes zusätzliche Spiel unter dieser Erklärung erhält einen eigenen Abschnitt über Daten, Zwecke, Dienste und Einstellungsmöglichkeiten. Bei wesentlich anderen Praktiken wird vor deren Anwendung eine passende Ergänzung oder eigene Erklärung bereitgestellt.\n[BESTÄTIGTEN SPIELEKATALOG UND WEITERE BEARBEITUNGEN ERGÄNZEN. DIE WÖRTLI-ANGABEN SIND KEINE PAUSCHALE ERKLÄRUNG, DASS KEINE DATEN ERHOBEN WERDEN.]'],
-      ['Empfänger und Bearbeitung im Ausland', 'Unsere Hosting- und E-Mail-Anbieter bearbeiten die oben beschriebenen Informationen zur Erbringung ihrer Dienste. Apple sowie die von dir gewählten Ziele beim Teilen bearbeiten Daten wie im jeweiligen Spieleabschnitt beschrieben. Bei einer verbindlichen gesetzlichen Pflicht geben wir die erforderlichen Angaben weiter.\n[WEITERE EMPFÄNGER, ALLE RELEVANTEN BEARBEITUNGSLÄNDER UND ERFORDERLICHE GARANTIEN FÜR AUSLANDÜBERMITTLUNGEN ERGÄNZEN. WEITERE WEITERGABEN, VERKÄUFE ODER MARKETINGVEREINBARUNGEN DES BETREIBERS BESTÄTIGEN.]'],
-      ['Wie lange Daten bleiben', 'Lokale Wörtli-Spielstände bleiben im Datenspeicher der App, bis dieser gelöscht wird. Das Löschen statt Auslagern der App entfernt normalerweise ihre lokalen Daten. Gerätebackups und bei Apple gespeicherte Game-Center-Daten sind davon getrennt. Wir können keine Löschung von Daten zusagen, die Apple oder ein von dir gewähltes Ziel beim Teilen verwaltet.\nWebsite-Protokolle: [DAUER]. Erledigte Supportkorrespondenz: [DAUER]. Gesetzlich erforderliche Geschäftsunterlagen: [KATEGORIEN UND FRISTEN]. Löschzyklus für Backups: [DAUER].\nMuss ein bestimmter Datensatz wegen einer gesetzlichen Pflicht oder eines laufenden Rechtsstreits länger bleiben, soll der Zugriff auf diesen Zweck beschränkt sein. [TATSÄCHLICHES AUFBEWAHRUNGSVERFAHREN BESTÄTIGEN.]'],
-      ['Deine Anfragen und Möglichkeiten', 'Du kannst dich an support@knistertap.com wenden, um Auskunft über bei uns vorhandene Angaben zu erhalten oder eine Berichtigung oder Löschung zu verlangen. Weitere Rechte wie Widerspruch, Einschränkung oder Datenübertragbarkeit hängen vom anwendbaren Recht ab. Beruht eine Bearbeitung auf einer Einwilligung, kannst du sie für die Zukunft widerrufen. Vor der Bearbeitung einer Anfrage können angemessene Angaben zur Identitätsprüfung nötig sein.\nDu kannst dich an die zuständige Datenschutzbehörde wenden. Für den Schweizer Betreiber ist dies der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB): https://www.edoeb.admin.ch/. Zuständigkeiten weiterer Behörden nach anwendbarem Recht bleiben bestehen. [ANTWORTVERFAHREN UND ALLFÄLLIGE ERFORDERLICHE VERTRETUNG ERGÄNZEN.]'],
-      ['Anwendbare Regeln und Zwecke', 'Für den Schweizer Betreiber gilt das schweizerische Datenschutzrecht. [WEITERE ANWENDBARE REGELN PRÜFEN. FALLS DIE DSGVO GILT, JEDE BEARBEITUNG IHRER TATSÄCHLICHEN RECHTSGRUNDLAGE ZUORDNEN UND RELEVANTE BERECHTIGTE INTERESSEN ERLÄUTERN; KEINE PAUSCHALE EINWILLIGUNG VERWENDEN.]\nDas Lesen dieser Erklärung ist keine Einwilligung in optionales Tracking oder sachfremdes Marketing. Erforderliche Entscheidungen werden vor Beginn der jeweiligen Bearbeitung gesondert angeboten.'],
-      ['Kinder und besonders schützenswerte Angaben', 'Altersfreigaben im App Store betreffen die Eignung von Inhalten. Sie begründen für sich allein keine Erlaubnis zur Bearbeitung von Daten von Kindern.\n[ZIELALTER, LÄNDER, AUSRICHTUNG AUF KINDER UND DIE FÜR DIE TATSÄCHLICHEN FUNKTIONEN ERFORDERLICHEN SCHUTZMASSNAHMEN BESTÄTIGEN.]\nDie Freizeitspiele von Knistertap sind kein Kanal zur Übermittlung von Diagnosen oder klinischen Unterlagen. Eine spätere Studie mit Gesundheitsdaten würde eigene Informationen und Teilnahmebedingungen benötigen. Ein Website-Besuch ist keine solche Teilnahme.'],
-      ['Änderungen dieser Erklärung', 'Wir aktualisieren diese Erklärung, wenn sich die beschriebenen Praktiken ändern, und nennen das Gültigkeitsdatum. Erfordert eine wesentliche Änderung eine zusätzliche Information oder eine neue Entscheidung, erfolgt dies vor ihrer Anwendung. Fragen kannst du an support@knistertap.com richten.'],
+  "title": "Datenschutzerklärung",
+  "intro": "Diese Erklärung beschreibt den Umgang mit Personendaten beim Besuch dieser Website, beim Kontakt mit dem Entwickler und bei der Nutzung der unten genannten Spiele. Die Angaben zu einzelnen Spielen ergänzen die gemeinsamen Informationen. Nicht jedes Spiel bearbeitet dieselben Daten.",
+  "sections": [
+    [
+      "Wer ist verantwortlich?",
+      "Kontaktangaben für Fragen zur hier beschriebenen Datenbearbeitung findest du im Impressum: /de/legal/.\nKontakt für Datenschutzfragen und Anfragen: support@knistertap.com.\nGültig ab: 15. September 2026. Website: https://knistertap.com."
     ],
-  },
+    [
+      "Besuch der Website",
+      "Dein Browser übermittelt beim Abruf einer Seite Verbindungsinformationen, darunter eine IP-Adresse und die für die Auslieferung der Seite benötigten Angaben.\nDiese Website wird über GitHub Pages bereitgestellt. GitHub protokolliert und speichert die IP-Adressen von Besucherinnen und Besuchern zu Sicherheitszwecken. Informationen zum Umgang von GitHub mit diesen Daten findest du unter https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement.\nKnistertap verwendet Umami über https://wave.21nauts.com, um die Nutzung der Website zu verstehen und die Seiten zu verbessern. Zu den von Umami beschriebenen Auswertungen gehören Seitenaufrufe, verweisende Websites, Browser und Betriebssystem, Gerätetyp und Land. Der Tracking-Code verwendet keine Cookies. Die Hosting- und Analytics-Infrastruktur erhält dennoch Verbindungsinformationen. Angaben zur Analytics-Software: https://docs.umami.is/docs/faq.\nSchriften, Bilder und Spielvideos werden von dieser Website ausgeliefert. Der Videoplayer lädt keine externe Videoplattform. Auf dieser Website gibt es keine Newsletter-Anmeldung und keinen zusätzlichen Werbetracker."
+    ],
+    [
+      "Kontakt mit dem Entwickler",
+      "Wenn du uns eine E-Mail schreibst, erhalten wir deine E-Mail-Adresse, den angegebenen Namen, deine Nachricht und allfällige Anhänge. Wir verwenden diese Angaben, um zu antworten, das gemeldete Problem zu untersuchen und die für seine Lösung nötige Korrespondenz zu führen. Bitte sende keine Passwörter, medizinischen Unterlagen oder Angaben über andere Personen, ausser dies ist erforderlich und du darfst sie weitergeben."
+    ],
+    [
+      "Wörtli: Spieldaten und Teilen",
+      "Wörtli speichert den Tag des aktuellen Tagesrätsels, eingegebene Versuche, Spielstatistiken, Serien und den Status der Hilfeanzeige auf deinem Gerät. So kannst du das Tagesrätsel fortsetzen und deine Ergebnisse ansehen. Übungsrunden werden nicht als später fortsetzbare Spielstände gespeichert.\nWörtli enthält Apple Game Center. Wenn du dort bereits angemeldet bist, kann Wörtli nach Abschluss einer Tagesrunde die Anzahl deiner Versuche und deine Serie übermitteln. Das Öffnen der Rangliste ist nicht der einzige Auslöser einer Übermittlung.\nGame Center ist ein Dienst von Apple. Dein Game-Center-Profil und deine Ergebnisse können gemäss Apples Dienst und deinen Einstellungen für andere sichtbar sein. Apples Angaben findest du unter https://www.apple.com/legal/privacy/data/en/game-center/. Game Center lässt sich über die Einstellungen deines Apple-Geräts verwalten.\nMit der Teilen-Funktion übergibst du eine Ergebniszusammenfassung an die von dir gewählte App oder Person. Für die anschliessende Bearbeitung gelten die Regeln dieses Ziels."
+    ],
+    [
+      "Empfänger und Bearbeitung im Ausland",
+      "Unsere Hosting- und E-Mail-Anbieter bearbeiten die oben beschriebenen Informationen zur Erbringung ihrer Dienste. Apple sowie die von dir gewählten Ziele beim Teilen bearbeiten Daten wie im jeweiligen Spieleabschnitt beschrieben. Bei einer verbindlichen gesetzlichen Pflicht geben wir die erforderlichen Angaben weiter."
+    ],
+    [
+      "Gespeicherte Daten und Löschung",
+      "Lokale Wörtli-Spielstände bleiben im Datenspeicher der App, bis dieser gelöscht wird. Das Löschen statt Auslagern der App entfernt normalerweise ihre lokalen Daten. Gerätebackups und bei Apple gespeicherte Game-Center-Daten sind davon getrennt. Wir können keine Löschung von Daten zusagen, die Apple oder ein von dir gewähltes Ziel beim Teilen verwaltet.\nBei Fragen zu gespeicherten Support-Nachrichten oder Website-Auswertungen und für Löschanfragen erreichst du uns unter support@knistertap.com. Für Daten, die GitHub oder Apple verwalten, beachte die oben verlinkten Angaben der Anbieter."
+    ],
+    [
+      "Deine Anfragen und Möglichkeiten",
+      "Du kannst dich an support@knistertap.com wenden, um Auskunft über bei uns vorhandene Angaben zu erhalten oder eine Berichtigung oder Löschung zu verlangen. Weitere Rechte wie Widerspruch, Einschränkung oder Datenübertragbarkeit hängen vom anwendbaren Recht ab. Beruht eine Bearbeitung auf einer Einwilligung, kannst du sie für die Zukunft widerrufen. Vor der Bearbeitung einer Anfrage können angemessene Angaben zur Identitätsprüfung nötig sein.\nDu kannst dich an die zuständige Datenschutzbehörde wenden. Für den Schweizer Betreiber ist dies der Eidgenössische Datenschutz- und Öffentlichkeitsbeauftragte (EDÖB): https://www.edoeb.admin.ch/. Zuständigkeiten weiterer Behörden nach anwendbarem Recht bleiben bestehen."
+    ],
+    [
+      "Kinder und besonders schützenswerte Angaben",
+      "Altersfreigaben im App Store betreffen die Eignung von Inhalten. Sie begründen für sich allein keine Erlaubnis zur Bearbeitung von Daten von Kindern.\nDie Freizeitspiele von Knistertap sind kein Kanal zur Übermittlung von Diagnosen oder klinischen Unterlagen. Eine spätere Studie mit Gesundheitsdaten würde eigene Informationen und Teilnahmebedingungen benötigen. Ein Website-Besuch ist keine solche Teilnahme."
+    ],
+    [
+      "Änderungen dieser Erklärung",
+      "Wir aktualisieren diese Erklärung, wenn sich die beschriebenen Praktiken ändern, und nennen das Gültigkeitsdatum. Erfordert eine wesentliche Änderung eine zusätzliche Information oder eine neue Entscheidung, erfolgt dies vor ihrer Anwendung. Fragen kannst du an support@knistertap.com richten."
+    ]
+  ],
+  "draft": false,
+  "updatedDate": "2026-09-15"
+},
   terms: {
     title: 'Nutzungsbedingungen',
     intro: 'Dieser Entwurf beschreibt die vorgesehenen Regeln für Knistertaps Website und zugehörige Spieledienste. Ergänze die offenen Angaben und bestätige die Art der Bereitstellung und Zustimmung, bevor du ihn als verbindliche Bedingungen verwendest.',
@@ -73,6 +158,37 @@ policies.de = {
       ['Änderungen, Streitfragen und Kontakt', 'Geänderte Bedingungen erhalten ein Datum. Über wesentliche Änderungen informieren wir angemessen. Wo eine erneute Zustimmung erforderlich ist, holen wir diese ein, statt allein auf weiteres Surfen zu vertrauen.\nAls vorgesehene Rechtswahl gilt schweizerisches Recht. Zwingender Schutz nach dem Recht deines gewöhnlichen Aufenthalts und zwingende Gerichtsstände bleiben unberührt. [ENDGÜLTIGE RECHTSWAHL UND ZIELMÄRKTE PRÜFEN; ES WIRD KEIN AUSSCHLIESSLICHER GERICHTSSTAND VORGEGEBEN.]\nBei Fragen wende dich an support@knistertap.com. Das hindert dich nicht daran, nach anwendbarem Recht ein Gericht, eine Behörde oder eine Schlichtungsstelle anzurufen.'],
     ],
   },
-  legal: {title:'Impressum', draft:false, intro:'Hier findest du die Kontaktmöglichkeiten für Knistertap.', sections:[['Kontakt','E-Mail für Fragen zur Website, Spielesupport und Datenschutz: support@knistertap.com\nWebsite: https://knistertap.com\nStand: 15. September 2026.']]},
+    legal: {
+  "title": "Impressum",
+  "draft": false,
+  "updatedDate": "2026-09-15",
+  "intro": "Knistertap ist ein Spieleprojekt von Candoo Labs. Hier erfährst du, wer hinter der Website steht, welche Inhalte du hier findest und wie du uns erreichst.",
+  "sections": [
+    [
+      "Über Candoo Labs",
+      "Candoo Labs steht hinter Knistertap und den Inhalten dieser Website. Knistertap stellt kleine Spiele für die Rätselpausen im Alltag vor, darunter das deutsche Wortspiel Wörtli.\nAuf dieser Website findest du Spielvorstellungen, Bilder und Videos aus den Spielen sowie Informationen zum Support."
+    ],
+    [
+      "Kontakt und Support",
+      "E-Mail: support@knistertap.com\nWebsite: https://knistertap.com\nDu kannst uns bei Fragen zu einem Spiel, zur Website, mit Feedback oder für eine Zusammenarbeit schreiben. Zum Beispiel: wenn dir ein Wort in Wörtli fehlt, das Spiel nicht startet, ein Link auf der Website nicht funktioniert oder du Bilder für einen Artikel anfragen möchtest.\nBei einem technischen Problem helfen uns Spielname, App-Version, Gerät, iOS-Version und die Schritte, die zum Problem geführt haben. Bitte sende keine Passwörter oder privaten Kontodaten."
+    ],
+    [
+      "Inhalte und Korrekturen",
+      "Die Screenshots, Videos und Beschreibungen zeigen, wie unsere Spiele funktionieren. Funktionen und Geräteanforderungen können sich mit Updates ändern. Die verfügbare Version und die unterstützten Geräte findest du im aktuellen App-Store-Eintrag.\nFalls dir ein Fehler auffällt, sende uns die Seitenadresse und eine kurze Beschreibung – zum Beispiel bei einem veralteten Screenshot oder einer unklar erklärten Spielregel."
+    ],
+    [
+      "Externe Dienste und Links",
+      "Einige Links führen zu Angeboten ausserhalb dieser Website. Der Download-Button öffnet zum Beispiel Apples App Store. Game-Center-Funktionen in Wörtli nutzen den Dienst von Apple.\nDiese Anbieter informieren selbst über ihre Dienste, Nutzungsbedingungen und Datenschutzpraktiken. Einen defekten Link auf unserer Website kannst du an support@knistertap.com melden."
+    ],
+    [
+      "Fragen zu Bildern, Videos und Texten",
+      "Wende dich an Candoo Labs, wenn du Material von der Website verwenden möchtest oder eine Frage zu einer Quellenangabe hast. Nenne uns zum Beispiel das Spielbild für deinen Artikel oder das Video für deine Präsentation. Hilfreich sind die betreffende Seite und eine kurze Beschreibung der geplanten Verwendung."
+    ],
+    [
+      "Datenschutz und Nutzungsbedingungen",
+      "Unsere Datenschutzerklärung beschreibt den Umgang mit Angaben auf der Website und in den dort genannten Spielen: https://knistertap.com/de/privacy/\nWeitere Informationen zur Nutzung der Website und zugehöriger Dienste findest du in den Nutzungsbedingungen: https://knistertap.com/de/terms/\nDatenschutzfragen kannst du an support@knistertap.com senden – zum Beispiel zu den Website-Auswertungen oder zu einer früheren Support-Anfrage.\nStand: 15. September 2026."
+    ]
+  ]
+},
 };
-for (const p of Object.values(policies.en)) p.sections = p.sections.map(([title, body]) => [title, body.replaceAll('[LEGAL NAME / COMPANY]', 'Candoo Labs / Wolke').replaceAll('[PUBLIC BUSINESS ADDRESS, COUNTRY]', 'Zaehlerweg 5, 6300 Zug, Switzerland').replaceAll('[PUBLIC BUSINESS ADDRESS]', 'Zaehlerweg 5, 6300 Zug').replaceAll('[COUNTRY]', 'Switzerland').replace('[CONFIRM THE OPERATOR’S JURISDICTION, THE RELEVANT AUTHORITY, RESPONSE PROCEDURE, AND ANY REQUIRED REPRESENTATIVE.]', 'For this Swiss operator, the relevant authority is the Federal Data Protection and Information Commissioner: https://www.edoeb.admin.ch/. Other competent authorities remain available under applicable law. [CONFIRM RESPONSE PROCEDURE AND ANY REQUIRED REPRESENTATIVE.]').replace('[CONFIRM WHICH DATA PROTECTION LAWS APPLY.', 'Swiss data protection law applies to this Swiss operator. [CONFIRM ANY OTHER APPLICABLE LAWS.').replace('[CONFIRM GOVERNING LAW AND ANY PERMITTED FORUM WITHOUT DISPLACING MANDATORY CONSUMER PROTECTION. THE OPERATOR’S DOMICILE HAS NOT BEEN SUPPLIED.]', 'The proposed governing law is Swiss law. Mandatory protection under the law of your habitual residence and mandatory jurisdiction rules remain unaffected. [REVIEW THE FINAL CHOICE OF LAW FOR THE TARGET MARKETS. NO EXCLUSIVE COURT IS SPECIFIED.]')]);
+for (const p of Object.values(policies.en)) p.sections = p.sections.map(([title, body]) => [title, body.replaceAll('[LEGAL NAME / COMPANY]', 'Candoo Labs').replaceAll('[PUBLIC BUSINESS ADDRESS, COUNTRY]', 'Zaehlerweg 5, 6300 Zug, Switzerland').replaceAll('[PUBLIC BUSINESS ADDRESS]', 'Zaehlerweg 5, 6300 Zug').replaceAll('[COUNTRY]', 'Switzerland').replace('[CONFIRM THE OPERATOR’S JURISDICTION, THE RELEVANT AUTHORITY, RESPONSE PROCEDURE, AND ANY REQUIRED REPRESENTATIVE.]', 'For this Swiss operator, the relevant authority is the Federal Data Protection and Information Commissioner: https://www.edoeb.admin.ch/. Other competent authorities remain available under applicable law. [CONFIRM RESPONSE PROCEDURE AND ANY REQUIRED REPRESENTATIVE.]').replace('[CONFIRM WHICH DATA PROTECTION LAWS APPLY.', 'Swiss data protection law applies to this Swiss operator. [CONFIRM ANY OTHER APPLICABLE LAWS.').replace('[CONFIRM GOVERNING LAW AND ANY PERMITTED FORUM WITHOUT DISPLACING MANDATORY CONSUMER PROTECTION. THE OPERATOR’S DOMICILE HAS NOT BEEN SUPPLIED.]', 'The proposed governing law is Swiss law. Mandatory protection under the law of your habitual residence and mandatory jurisdiction rules remain unaffected. [REVIEW THE FINAL CHOICE OF LAW FOR THE TARGET MARKETS. NO EXCLUSIVE COURT IS SPECIFIED.]')]);
