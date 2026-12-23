@@ -15,6 +15,9 @@ createServer(async(req,res)=>{
    file=path.join(file,'index.html');
   }
   const data=await readFile(file);
-  res.writeHead(200,{'Content-Type':types[path.extname(file)]||'application/octet-stream','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin','Content-Security-Policy':"default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'",'Cache-Control':'no-store'});res.end(data);
+  // Safari plays a video only if the server can send parts of it.
+  const range=/^bytes=(\d+)-(\d*)$/.exec(req.headers.range||''),start=range?Number(range[1]):0,end=Math.min(range?.[2]?Number(range[2]):Infinity,data.length-1);
+  if(range&&start>end){res.writeHead(416,{'Content-Range':`bytes */${data.length}`});return res.end();}
+  res.writeHead(range?206:200,{'Accept-Ranges':'bytes','Content-Length':end-start+1,...(range&&{'Content-Range':`bytes ${start}-${end}/${data.length}`}),'Content-Type':types[path.extname(file)]||'application/octet-stream','X-Content-Type-Options':'nosniff','Referrer-Policy':'strict-origin-when-cross-origin','Content-Security-Policy':"default-src 'self'; img-src 'self'; style-src 'self'; font-src 'self'; base-uri 'self'; frame-ancestors 'none'; form-action 'none'",'Cache-Control':'no-store'});res.end(data.subarray(start,end+1));
  }catch{res.writeHead(404,{'Content-Type':'text/html; charset=utf-8'});res.end('<h1>Page not found</h1><a href="/en/">Back to Knistertap</a>');}
 }).listen(Number(process.env.PORT||5188),'127.0.0.1',()=>console.log(`Knistertap preview: http://127.0.0.1:${process.env.PORT||5188}`));
