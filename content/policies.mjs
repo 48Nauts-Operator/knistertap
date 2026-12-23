@@ -7,7 +7,7 @@ export const policies = {
   "sections": [
     [
       "Who is responsible?",
-      "Contact details for questions about the processing described in this notice are listed in the legal notice: /en/legal/.\nContact for privacy questions and requests: support@knistertap.com.\nEffective date: 15 September 2026. Website: https://knistertap.com."
+      "Contact details for questions about the processing described in this notice are listed in the legal notice: /en/legal/.\nContact for privacy questions and requests: support@knistertap.com.\nEffective date: 23 December 2026. Website: https://knistertap.com."
     ],
     [
       "Website visits",
@@ -19,7 +19,7 @@ export const policies = {
     ],
     [
       "Wörtli: game data and sharing",
-      "Wörtli stores the current daily puzzle day, submitted guesses, game statistics, streak information, and whether you have seen the help screen on your device. This lets the game resume your daily puzzle and display your results. Practice rounds are not saved as games you can resume later.\nWörtli includes Apple Game Center. If you are already authenticated with Game Center, Wörtli can submit your guess count and streak when a daily round ends. Opening the leaderboard is not the only trigger for a submission.\nGame Center is an Apple service. Your Game Center profile and scores can be visible to others according to Apple’s service and your settings. Apple describes its handling at https://www.apple.com/legal/privacy/data/en/game-center/. You can manage Game Center through your Apple device settings.\nUsing the game’s share action sends a result summary to the app or recipient you choose. That destination handles the shared information under its own practices."
+      "Wörtli stores the current daily puzzle day, submitted guesses, game statistics, streak information, and whether you have seen the help screen on your device. This lets the game resume your daily puzzle and display your results. Practice rounds are not saved as games you can resume later.\nFrom version 1.1, Wörtli also keeps a history of your finished daily puzzles on your device: the day, the word, the number of guesses and the solving time. The calendar and statistics use it. If you set reminders, Wörtli stores the times you choose on your device and asks for permission to send notifications. The reminders are scheduled on your iPhone and are not sent through a Knistertap server.\nWörtli includes Apple Game Center. If you are already authenticated with Game Center, Wörtli can submit your guess count and streak when a daily round ends. Opening the leaderboard is not the only trigger for a submission.\nGame Center is an Apple service. Your Game Center profile and scores can be visible to others according to Apple’s service and your settings. Apple describes its handling at https://www.apple.com/legal/privacy/data/en/game-center/. You can manage Game Center through your Apple device settings.\nUsing the game’s share action sends a result summary to the app or recipient you choose. That destination handles the shared information under its own practices."
     ],
     [
       "Recipients and international processing",
@@ -43,7 +43,7 @@ export const policies = {
     ]
   ],
   "draft": false,
-  "updatedDate": "2026-09-15"
+  "updatedDate": "2026-12-23"
 },
   terms: {
       title: 'Terms of Service',
@@ -103,7 +103,7 @@ policies.de = {
   "sections": [
     [
       "Wer ist verantwortlich?",
-      "Kontaktangaben für Fragen zur hier beschriebenen Datenbearbeitung findest du im Impressum: /de/legal/.\nKontakt für Datenschutzfragen und Anfragen: support@knistertap.com.\nGültig ab: 15. September 2026. Website: https://knistertap.com."
+      "Kontaktangaben für Fragen zur hier beschriebenen Datenbearbeitung findest du im Impressum: /de/legal/.\nKontakt für Datenschutzfragen und Anfragen: support@knistertap.com.\nGültig ab: 23. Dezember 2026. Website: https://knistertap.com."
     ],
     [
       "Besuch der Website",
@@ -115,7 +115,7 @@ policies.de = {
     ],
     [
       "Wörtli: Spieldaten und Teilen",
-      "Wörtli speichert den Tag des aktuellen Tagesrätsels, eingegebene Versuche, Spielstatistiken, Serien und den Status der Hilfeanzeige auf deinem Gerät. So kannst du das Tagesrätsel fortsetzen und deine Ergebnisse ansehen. Übungsrunden werden nicht als später fortsetzbare Spielstände gespeichert.\nWörtli enthält Apple Game Center. Wenn du dort bereits angemeldet bist, kann Wörtli nach Abschluss einer Tagesrunde die Anzahl deiner Versuche und deine Serie übermitteln. Das Öffnen der Rangliste ist nicht der einzige Auslöser einer Übermittlung.\nGame Center ist ein Dienst von Apple. Dein Game-Center-Profil und deine Ergebnisse können gemäss Apples Dienst und deinen Einstellungen für andere sichtbar sein. Apples Angaben findest du unter https://www.apple.com/legal/privacy/data/en/game-center/. Game Center lässt sich über die Einstellungen deines Apple-Geräts verwalten.\nMit der Teilen-Funktion übergibst du eine Ergebniszusammenfassung an die von dir gewählte App oder Person. Für die anschliessende Bearbeitung gelten die Regeln dieses Ziels."
+      "Wörtli speichert den Tag des aktuellen Tagesrätsels, eingegebene Versuche, Spielstatistiken, Serien und den Status der Hilfeanzeige auf deinem Gerät. So kannst du das Tagesrätsel fortsetzen und deine Ergebnisse ansehen. Übungsrunden werden nicht als später fortsetzbare Spielstände gespeichert.\nAb Version 1.1 speichert Wörtli auf deinem Gerät auch den Verlauf deiner beendeten Tagesrätsel: Tag, Wort, Anzahl Versuche und Lösungszeit. Kalender und Statistik nutzen diese Angaben. Wenn du Erinnerungen einstellst, speichert Wörtli die gewählten Zeiten auf deinem Gerät und fragt nach der Erlaubnis für Mitteilungen. Die Erinnerungen werden auf deinem iPhone geplant und nicht über einen Server von Knistertap verschickt.\nWörtli enthält Apple Game Center. Wenn du dort bereits angemeldet bist, kann Wörtli nach Abschluss einer Tagesrunde die Anzahl deiner Versuche und deine Serie übermitteln. Das Öffnen der Rangliste ist nicht der einzige Auslöser einer Übermittlung.\nGame Center ist ein Dienst von Apple. Dein Game-Center-Profil und deine Ergebnisse können gemäss Apples Dienst und deinen Einstellungen für andere sichtbar sein. Apples Angaben findest du unter https://www.apple.com/legal/privacy/data/en/game-center/. Game Center lässt sich über die Einstellungen deines Apple-Geräts verwalten.\nMit der Teilen-Funktion übergibst du eine Ergebniszusammenfassung an die von dir gewählte App oder Person. Für die anschliessende Bearbeitung gelten die Regeln dieses Ziels."
     ],
     [
       "Empfänger und Bearbeitung im Ausland",
@@ -139,7 +139,7 @@ policies.de = {
     ]
   ],
   "draft": false,
-  "updatedDate": "2026-09-15"
+  "updatedDate": "2026-12-23"
 },
   terms: {
     title: 'Nutzungsbedingungen',

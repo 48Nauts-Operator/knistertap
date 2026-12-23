@@ -1,6 +1,6 @@
 # Knistertap — Privacy Policy
 
-> Updated / Stand: 2026-09-15
+> Updated / Stand: 2026-12-23
 
 This notice explains how Knistertap handles personal information when you visit this website, contact the developer, or use a game listed below. Game-specific sections supplement the shared information; they do not imply that every game processes the same data.
 
@@ -8,7 +8,7 @@ This notice explains how Knistertap handles personal information when you visit 
 
 Contact details for questions about the processing described in this notice are listed in the legal notice: /en/legal/.
 Contact for privacy questions and requests: support@knistertap.com.
-Effective date: 15 September 2026. Website: https://knistertap.com.
+Effective date: 23 December 2026. Website: https://knistertap.com.
 
 ## 2. Website visits
 
@@ -24,6 +24,7 @@ When you email us, we receive your email address, the name you provide, your mes
 ## 4. Wörtli: game data and sharing
 
 Wörtli stores the current daily puzzle day, submitted guesses, game statistics, streak information, and whether you have seen the help screen on your device. This lets the game resume your daily puzzle and display your results. Practice rounds are not saved as games you can resume later.
+From version 1.1, Wörtli also keeps a history of your finished daily puzzles on your device: the day, the word, the number of guesses and the solving time. The calendar and statistics use it. If you set reminders, Wörtli stores the times you choose on your device and asks for permission to send notifications. The reminders are scheduled on your iPhone and are not sent through a Knistertap server.
 Wörtli includes Apple Game Center. If you are already authenticated with Game Center, Wörtli can submit your guess count and streak when a daily round ends. Opening the leaderboard is not the only trigger for a submission.
 Game Center is an Apple service. Your Game Center profile and scores can be visible to others according to Apple’s service and your settings. Apple describes its handling at https://www.apple.com/legal/privacy/data/en/game-center/. You can manage Game Center through your Apple device settings.
 Using the game’s share action sends a result summary to the app or recipient you choose. That destination handles the shared information under its own practices.

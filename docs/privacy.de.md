@@ -1,6 +1,6 @@
 # Knistertap — Datenschutzerklärung
 
-> Updated / Stand: 2026-09-15
+> Updated / Stand: 2026-12-23
 
 Diese Erklärung beschreibt den Umgang mit Personendaten beim Besuch dieser Website, beim Kontakt mit dem Entwickler und bei der Nutzung der unten genannten Spiele. Die Angaben zu einzelnen Spielen ergänzen die gemeinsamen Informationen. Nicht jedes Spiel bearbeitet dieselben Daten.
 
@@ -8,7 +8,7 @@ Diese Erklärung beschreibt den Umgang mit Personendaten beim Besuch dieser Webs
 
 Kontaktangaben für Fragen zur hier beschriebenen Datenbearbeitung findest du im Impressum: /de/legal/.
 Kontakt für Datenschutzfragen und Anfragen: support@knistertap.com.
-Gültig ab: 15. September 2026. Website: https://knistertap.com.
+Gültig ab: 23. Dezember 2026. Website: https://knistertap.com.
 
 ## 2. Besuch der Website
 
@@ -24,6 +24,7 @@ Wenn du uns eine E-Mail schreibst, erhalten wir deine E-Mail-Adresse, den angege
 ## 4. Wörtli: Spieldaten und Teilen
 
 Wörtli speichert den Tag des aktuellen Tagesrätsels, eingegebene Versuche, Spielstatistiken, Serien und den Status der Hilfeanzeige auf deinem Gerät. So kannst du das Tagesrätsel fortsetzen und deine Ergebnisse ansehen. Übungsrunden werden nicht als später fortsetzbare Spielstände gespeichert.
+Ab Version 1.1 speichert Wörtli auf deinem Gerät auch den Verlauf deiner beendeten Tagesrätsel: Tag, Wort, Anzahl Versuche und Lösungszeit. Kalender und Statistik nutzen diese Angaben. Wenn du Erinnerungen einstellst, speichert Wörtli die gewählten Zeiten auf deinem Gerät und fragt nach der Erlaubnis für Mitteilungen. Die Erinnerungen werden auf deinem iPhone geplant und nicht über einen Server von Knistertap verschickt.
 Wörtli enthält Apple Game Center. Wenn du dort bereits angemeldet bist, kann Wörtli nach Abschluss einer Tagesrunde die Anzahl deiner Versuche und deine Serie übermitteln. Das Öffnen der Rangliste ist nicht der einzige Auslöser einer Übermittlung.
 Game Center ist ein Dienst von Apple. Dein Game-Center-Profil und deine Ergebnisse können gemäss Apples Dienst und deinen Einstellungen für andere sichtbar sein. Apples Angaben findest du unter https://www.apple.com/legal/privacy/data/en/game-center/. Game Center lässt sich über die Einstellungen deines Apple-Geräts verwalten.
 Mit der Teilen-Funktion übergibst du eine Ergebniszusammenfassung an die von dir gewählte App oder Person. Für die anschliessende Bearbeitung gelten die Regeln dieses Ziels.
