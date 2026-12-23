@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       mode:
-        description: Build type (preview keeps draft labels and noindex)
+        description: Build type (preview keeps draft labels and noindex on draft policies)
         type: choice
         options:
           - preview

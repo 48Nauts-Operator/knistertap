@@ -32,7 +32,7 @@ The owner is **Candoo Labs, Zaehlerweg 5, 6300 Zug, Switzerland**, as supplied b
 
 The Terms of Service supplement website/service use. They are not a replacement custom Apple EULA. The Privacy Policy has a Wörtli-specific section grounded in the inspected source, including automatic Game Center submissions when authenticated.
 
-`npm run build` creates a preview with noindex metadata and a disallow-all robots file. `npm run build:release` checks that a support email, HTTPS domain, and reviewed policies without editorial placeholders are present. That check is not a legal compliance determination. Neither command deploys or registers a domain.
+`npm run build` creates a preview. Search engines may list every page except policies that are still drafts (currently the Terms), which keep a draft label and `noindex`. The build also writes `robots.txt` and `sitemap.xml`. `npm run build:release` checks that a support email, HTTPS domain, and reviewed policies without editorial placeholders are present. That check is not a legal compliance determination. Neither command deploys or registers a domain.
 
 ## Validation
 
@@ -53,7 +53,7 @@ The full server URLs are `ssh://git@cosmos.tail138398.ts.net:2222/48Nauts/Kniste
 
 One-time GitHub setup: [Settings → Pages](https://github.com/48Nauts-Operator/knistertap/settings/pages), then choose **GitHub Actions** as the source. Enter **knistertap.com** under Custom domain and save it. Enable Enforce HTTPS when available. After enabling Pages, rerun a failed initial deployment from the Actions tab if necessary. The intended website URL is `https://knistertap.com`; the default Pages URL is `https://48nauts-operator.github.io/knistertap/`.
 
-Pushes build the current preview, retaining policy draft labels and noindex metadata. A deployed preview is publicly accessible; noindex is not access control. The manual workflow offers a `release` build, which uses the existing release checks and requires remaining policy placeholders to be resolved. Set the push default to `release` when the launch content is final.
+Pushes build the current preview, retaining draft labels and `noindex` on draft policies only. A deployed preview is publicly accessible; noindex is not access control. The manual workflow offers a `release` build, which uses the existing release checks and requires remaining policy placeholders to be resolved. Set the push default to `release` when the launch content is final.
 
 The workflow reads the Pages base path automatically, supporting the repository URL and a later custom domain. To test a repository-path build locally, use `KNISTERTAP_BASE_PATH=/knistertap npm run build`; run `npm run build` again for the normal local preview at `/`. Fonts, image URLs, language links and redirects support both paths.
 
