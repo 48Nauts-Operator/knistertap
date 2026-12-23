@@ -18,3 +18,8 @@
 @media(max-width:800px){.gameplay-figure{flex-basis:auto;width:min(100%,320px);align-self:center}.game-detail h1{font-size:clamp(40px,8vw,64px)}}
 
 .video-transcript{font-size:14px;line-height:22px;color:var(--muted);width:100%}.video-transcript summary{cursor:pointer;color:var(--blue)}.video-transcript p{margin-top:12px}
+
+.next-icon{border-radius:22px;flex-shrink:0}
+.screenshots{max-width:1440px;margin-inline:auto;padding:0 80px 64px}.screenshots h2{font-size:44px}.screenshots h3{font-size:22px;letter-spacing:-.02em;margin:32px 0 16px}.screenshots p{font-size:14px;color:var(--muted);margin-top:16px}.shots{display:flex;gap:20px;overflow-x:auto;padding-bottom:14px;scroll-snap-type:x proximity}.shots:focus-visible{outline:3px solid var(--blue);outline-offset:6px;border-radius:4px}.shots img{height:auto;flex-shrink:0;border-radius:20px;scroll-snap-align:start}.shots.phone img{width:236px}.shots.duo img{width:480px}
+@media(max-width:1240px){.screenshots{padding-inline:48px}}
+@media(max-width:650px){.screenshots{padding:0 24px 44px}.screenshots h2{font-size:36px}.shots{gap:14px}.shots.phone img{width:200px}.shots.duo img{width:300px}}
